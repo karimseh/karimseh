@@ -35,6 +35,4 @@ I build production web applications, interactive 3D/WebGL experiences, distribut
 
 ## Research Focus
 
-- **Byzantine Fault-Tolerant Consensus & Distributed Systems** — Designing and prototyping responsive BFT protocols (HotStuff-2) and P2P networking layers.
-- **Secure Electronic Health Records (EHR)** — Combining permissioned/BFT ledgers with cryptographic access control for healthcare data sharing.
-- **Applied AI & Information Retrieval** — Hybrid lexical/semantic retrieval and NLP pipelines for academic and domain-specific search.
+My research interests lie at the intersection of **distributed systems, cybersecurity, and artificial intelligence**, with a particular focus on developing secure, privacy-preserving, scalable, and interoperable systems for data management and sharing, especially in healthcare.
